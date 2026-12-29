@@ -1,35 +1,37 @@
 # SuperBoy Spotify Podcast
 
-AiUpAiDown 频道开源存档。主持人 SuperBoy，源头托管 Spotify for Creators。
+AiUpAiDown 与 DailyThreeSet 播客的开源仓库。所有已发布单集的稿件、音频、信息说明与字幕都在这里，任何人都可以免费收听、阅读、引用和再创作。
+
+## 为什么有这个仓库
+
+播客音频散落在各平台，稿件和字幕听众拿不到。这个仓库把每集的完整成果公开出来：想复听的直接播音频，想看文字的读稿件，想做字幕、翻译、二次创作的有现成素材。内容公开，价值才流动。
 
 ## 节目
 
-- **AiUpUpUp**：每日一更，晚上发布。5 到 15 分钟深聊一个 AI 话题，资讯、事件与解读。
-- **AiDownDown**：每日一更，早上发布。5 到 10 分钟整理当天最重要的 AI 与科技动态。
+- **AiUpUpUp**：每天深聊一个 AI 话题，5–15 分钟。发生了什么、为什么重要、接下来可能怎样。
+- **AiDownDown**：每天整理最重要的 AI 与科技动态，5–10 分钟。
+- **高质量早晨**：每天清晨全领域热点精选。
+- **忙里偷闲事**：每天深聊一个事件。
+- **睡眠夜静修**：每晚一个知识主题，陪你放松入睡。
 
-Ai 之旅，一路 Up And Down。
+每周五还有声湃托管精选合集 AiUpAiDown，1 小时以上汇总当周精华。
 
-## 目录结构
+## 仓库结构
 
 ```
-AiUpUpUp/
-└── 2026-01/
-    ├── 01_EP1/
-    │   ├── script.md
-    │   ├── audio.mp3
-    │   ├── notes.md
-    │   └── transcript.srt
-    └── 02_EP2/
-AiDownDown/
-└── 2026-01/
-    └── 01_EP1/
+节目名/
+  YYYY-MM/
+    DD_EPn/
+      script.md       单集稿件
+      audio.mp3       成片音频
+      notes.md        单集信息与来源
+      transcript.srt  字幕
 ```
 
-- 节目文件夹：AiUpUpUp 与 AiDownDown 分开，两档集数各自独立计数。
-- 月份文件夹：`YYYY-MM`。
-- 每集文件夹：`DD_EPn`，DD 是当月日期，EPn 是该节目集数，EP 后直接跟数值，不补零。
-- 每集四个文件：`script.md` 文字稿、`audio.mp3` 成片音频、`notes.md` 本集说明与来源、`transcript.srt` 带时间轴字幕。
+## 收听
 
-## 授权
+Spotify 搜索 AiUpUpUp、AiDownDown、高质量早晨、忙里偷闲事、睡眠夜静修；Apple Podcasts 搜索同名节目。
 
-文字稿与音频采用 CC BY 4.0，见 LICENSE。使用时请署名 SuperBoy 并注明出处。
+## 许可
+
+CC BY 4.0，署名 SuperBoy 即可自由使用。
