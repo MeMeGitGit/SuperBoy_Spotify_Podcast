@@ -4,7 +4,7 @@
 - 标题：AiUp | 前沿模型在 208 道新题最高只得 22%，分数为什么骗了预期
 - 计划发布：2027-01-02 20:00（Asia/Hong_Kong），Season 1 Episode 7，explicit No，promotional No
 - 声音：avocado_v2:MAI_03_zh_cn_033d776d
-- 成片：8 分 52 秒，48kHz/192kbps，-15.96 LUFS，真峰值 -1.49dB
+- 成片：8 分 53 秒，48kHz/192kbps，-15.62 LUFS，真峰值 -1.51dB
 
 ## 简介
 
